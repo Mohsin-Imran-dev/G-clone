@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>New Tab</title>
+    <link rel="icon" href="computer-wallpaper-ball-symbol-yellow-google-chrome-thumbnail.jpg" type="image">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.cdnfonts.com/css/product-sans" rel="stylesheet">
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/product-sans');
+
+        /* ========== YOUR ORIGINAL CSS - COMPLETELY UNCHANGED ========== */
+        html, body{
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            position: relative;
+            background-image: url(grigorii-shcheglov-kSE7IISoyoA-unsplash.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .page{
+            position: relative;
+            margin-left: 90px;
+        }
+        .Elements{
+            position: absolute;
+            display:inline-flex; 
+            justify-content: end;
+            top: 10px;
+            right: 50px;
+            gap: 35px;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .Personal{
+            height: 30px;
+            width: 30px;
+            background-color: #5C6BC0;
+            border-radius: 50%;
+            margin-top: 6px;
+            display: flex;
+            font-family: 'Product Sans', sans-serif;
+            padding-top: 2px;
+            padding-right: 2px;
+            padding-left: 2px;
+            justify-content: center;
+            align-items: center;
+        }
+        .head{
+            color: white;
+            position: absolute;
+            left: 480px;
+            top: 150px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            color: #EEEEEE;
+            font-size: 5rem;
+            font-family: 'Product Sans', sans-serif;
+        }
+        .searchBar{
+            top: 280px;
+            left: 310px;
+            position: absolute;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30px;
+            border: none;
+        }
+        input{
+            padding: 0.8rem;
+            border: none;
+            width: 500px;
+            outline: none;
+        }
+        .input:focus {
+            border-bottom: 2px solid #4285F4; /* Change bottom border color on focus */
+        }
+
+        .Magnifier{
+            margin-left: 15px;
+        }
+        .microphone,.camera{
+            margin-right: 10px;
+        }
+
+        .shortcuts{
+            display: flex;
+            gap: 80px;
+            position: absolute;
+            top: 380px;
+            left: 330px;
+            color: white;
+        }
+        .circle{
+            height: 45px;
+            width: 45px;
+            background-color: #EEEEEE;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+        }
+        .inner-circle{
+            height: 25px;
+            width: 25px;
+            background-color: purple;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            font-weight: 100;
+            font-family: 'Product Sans', sans-serif;
+            font-size: 0.80rem;
+        }
+
+        .bottom{
+            position: absolute;
+            display: flex;
+            top: 550px;
+            left: 25px;
+        }
+        .linkk{
+            margin-left: 11px;
+            color: white;
+            font-size: 0.75rem;
+            font-family: 'Product Sans', sans-serif;
+        }
+        .url{
+            background-color: wheat;
+            color: white;
+            transform: rotate(45deg);
+        }
+
+        /* ========== RESPONSIVE ADDITIONS START HERE ========== */
+        /* Only mobile/tablet styles added, no desktop changes */
+        
+        @media screen and (max-width: 900px) {
+            .page {
+                margin-left: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                min-height: 100vh;
+            }
+            
+            .Elements {
+                position: relative;
+                top: auto;
+                right: auto;
+                justify-content: flex-end;
+                width: 90%;
+                padding: 15px 20px;
+                gap: 25px;
+                font-size: 0.85rem;
+            }
+            
+            .head {
+                position: relative;
+                left: auto;
+                top: auto;
+                margin-top: 40px;
+                font-size: 4rem;
+                text-align: center;
+            }
+            
+            .searchBar {
+                position: relative;
+                top: auto;
+                left: auto;
+                margin-top: 30px;
+                width: 85%;
+                max-width: 500px;
+            }
+            
+            input {
+                width: 100%;
+                min-width: 0;
+                padding: 0.7rem;
+                font-size: 0.9rem;
+            }
+            
+            .shortcuts {
+                position: relative;
+                top: auto;
+                left: auto;
+                margin-top: 40px;
+                gap: 40px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .bottom {
+                position: relative;
+                top: auto;
+                left: auto;
+                margin-top: 50px;
+                margin-bottom: 30px;
+                justify-content: center;
+                width: 100%;
+            }
+            
+            .linkk {
+                font-size: 0.7rem;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .Elements {
+                gap: 15px;
+                font-size: 0.8rem;
+                padding: 10px 15px;
+                width: 95%;
+            }
+            
+            .head {
+                font-size: 3rem;
+                margin-top: 30px;
+            }
+            
+            .searchBar {
+                width: 92%;
+                margin-top: 25px;
+            }
+            
+            input {
+                padding: 0.6rem;
+                font-size: 0.85rem;
+            }
+            
+            .Magnifier {
+                margin-left: 10px;
+                width: 16px;
+                height: 16px;
+            }
+            
+            .microphone, .camera {
+                margin-right: 8px;
+                width: 18px;
+                height: 18px;
+            }
+            
+            .shortcuts {
+                gap: 25px;
+                margin-top: 35px;
+            }
+            
+            .circle {
+                height: 40px;
+                width: 40px;
+            }
+            
+            .inner-circle {
+                height: 22px;
+                width: 22px;
+                font-size: 0.7rem;
+            }
+            
+            .bottom {
+                margin-top: 40px;
+                padding: 0 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+            }
+            
+            .linkk {
+                font-size: 0.65rem;
+                margin-left: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="Elements">
+            <p>Gmail</p>
+            <p>Images</p>
+            <p><i class="fa-solid fa-flask"></i></p>
+            <div class="Personal"><p>M</p></div>
+        </div>
+        <div class="head">Google</div>
+        <div class="searchBar">
+            <img class="Magnifier" width="18" height="18" src="https://img.icons8.com/ios/50/search--v1.png" alt="search--v1"/>
+            <input type="search" name="search" placeholder="Search Google or type a URL">
+            <img class="microphone" width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/microphone.png" alt="microphone"/>
+            <img class="camera" width="20" height="20" src="https://img.icons8.com/material-sharp/24/camera--v2.png" alt="camera--v2"/>
+        </div>
+        <div class="shortcuts">
+        <div class="circle">
+        <div class="inner-circle" style="background-color: #617D67;">Y</div>
+        </div>
+        
+        <div class="circle">
+            <div class="inner-circle" style="background-color:#876F85;" >A</div>
+        </div>
+        
+        <div class="circle">
+        <div class="inner-circle" style="background-color: #B95D23;">B</div>
+        </div>
+        
+        <div class="circle">
+        <div class="inner-circle" style="background-color: #647D61;">M</div>
+        </div>
+        
+        <div class="circle">
+        <div class="inner-circle" style="background-color: #EEEEEE; color: black; font-size: 1.50rem; font-weight: 200; padding-bottom: 2px;">+</div>
+        </div>
+        </div>
+        <div class="bottom">
+            <img class="url" width="15" height="15" src="./url.png" alt="link--v1"/>
+            <a class="linkk" href="#">Photo by NASA Image Library</a>
+        </div>
+    </div>
+</body>
+</html>
